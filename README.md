@@ -57,7 +57,7 @@ I work on making generative AI cheap enough to run where it is needed: on phones
   [arXiv](https://arxiv.org/abs/2611.23619) · [PDF](https://arxiv.org/pdf/2611.23619)
 - **LazyWeights: Decode-on-Demand Edge LLMs**<br>
   Arnab Sanyal, Gourav Datta, Sandeep P. Chinchali · *Preprint, under review*, 2026<br>
-  [Project page](https://arnabsanyal.com/preprint/lazyweights.html) · [arXiv](https://arxiv.org/abs/2611.17108) · [Code](https://github.com/arnabsanyal/LazyWeights) · [Models](https://huggingface.co/collections/arnabsanyal/lazyweights-6af7242c458566ddfc0b34de)
+  [Project page](https://arnabsanyal.com/preprint/lazyweights.html) · [arXiv](https://arxiv.org/abs/2611.17108) · [Code](https://github.com/arnabsanyal/LazyWeights) · [Models](https://huggingface.co/collections/arnabsanyal/lazyweights-6af7242c458566ddfc0b34de) · [Slides](https://arnabsanyal.com/preprint/lazyweights.html#Slides)
 - **Chameleon: Dynamic Format Adapter for Efficient Diffusion**<br>
   Arnab Sanyal, Sandeep Chinchali · *Preprint, under review*, 2026<br>
   [Project page](https://arnabsanyal.com/preprint/chameleon.html) · [arXiv](https://arxiv.org/abs/2609.33496) · [Code](https://github.com/arnabsanyal/Chameleon)
