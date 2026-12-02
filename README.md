@@ -45,9 +45,9 @@ I work on making generative AI cheap enough to run where it is needed: on phones
 
 | Thread | Focus | Papers |
 |---|---|---|
-| **Post-training quantization & number formats** | Choosing the format, not just the scale: INT, FP8, MX and NF4 formats picked per weight channel and per diffusion timestep, and GPTQ steered so llama.cpp's integer codes compress, with no retraining. | LazyWeights (under review), Chameleon (under review), EntroLLM (ICASSP 2026) |
+| **Post-training quantization & number formats** | Choosing the format, not just the scale: INT, FP8, MX and NF4 formats picked per weight channel and per diffusion timestep, and GPTQ steered so llama.cpp's integer codes compress, with no retraining; for quantized diffusion models, the sampling schedule is second order and the precision first order. | STORK (under review), LazyWeights (under review), Chameleon (under review), EntroLLM (ICASSP 2026) |
 | **Entropy-coded model compression** | Bits that are cheaper to move: entropy-reducing quantization, Huffman coding and parallel decoding, in software or on demand in hardware, for bandwidth-starved devices. | LazyWeights (under review), EntroLLM (ICASSP 2026), EntroMCU (ISVLSI 2026), OASIS (ISVLSI 2026), in-sensor compression (IEEE TETC, under review) |
-| **Hardware–algorithm co-design** | From kernels to microcontrollers: a Huffman decode unit between DRAM and L2 for edge GPUs, ternary GEMM kernels, KV-aware SRAM/Flash management for LLMs on Cortex-M, tiled execution with Flash/SRAM/TCM-aware placement for wearable EEG, and multiplication-free log-domain training. | EEG2MCU (DATE 2027), LazyWeights (under review), EntroMCU (ISVLSI 2026), log-domain training (ICASSP 2020), EntroLLM (ICASSP 2026) |
+| **Hardware–algorithm co-design** | From kernels to microcontrollers: a roofline cost model that trades diffusion steps for precision, a Huffman decode unit between DRAM and L2 for edge GPUs, ternary GEMM kernels, KV-aware SRAM/Flash management for LLMs on Cortex-M, tiled execution with Flash/SRAM/TCM-aware placement for wearable EEG, and multiplication-free log-domain training. | EEG2MCU (DATE 2027), STORK (under review), LazyWeights (under review), EntroMCU (ISVLSI 2026), log-domain training (ICASSP 2020), EntroLLM (ICASSP 2026) |
 | **Efficient perception: in-sensor, wearable & video** | Compute where the data is born: in-sensor encoders that compress representations on-chip, wearable EEG inference on microcontrollers that treats electrode count as a hardware design variable, and real-time neuro-symbolic video understanding. | EEG2MCU (DATE 2027), OASIS (ISVLSI 2026), in-sensor compression (IEEE TETC, under review), RT-NeuS (NeuS 2026) |
 
 ## Publications
@@ -55,6 +55,9 @@ I work on making generative AI cheap enough to run where it is needed: on phones
 - **EEG2MCU: Sensing-to-Execution Co-Design for Wearable EEG Inference**<br>
   Shoma Yukawa, Meghna Roychowdhury, Arnab Sanyal, Chengwei Zhou, Shreyas Sen, Gourav Datta · *DATE 2027*<br>
   [arXiv](https://arxiv.org/abs/2611.23619) · [PDF](https://arxiv.org/pdf/2611.23619)
+- **STORK: STeps Or Reduced-precision Kernels?**<br>
+  Arnab Sanyal, Sandeep P. Chinchali · *Preprint, under review*, 2026<br>
+  [Project page](https://arnabsanyal.com/preprint/stork.html) · [arXiv](https://arxiv.org/abs/2612.02199) · [Code](https://github.com/arnabsanyal/stork) · [Data](https://huggingface.co/collections/arnabsanyal/stork-6b0fd56d95ecbe42e6438307)
 - **LazyWeights: Decode-on-Demand Edge LLMs**<br>
   Arnab Sanyal, Gourav Datta, Sandeep P. Chinchali · *Preprint, under review*, 2026<br>
   [Project page](https://arnabsanyal.com/preprint/lazyweights.html) · [arXiv](https://arxiv.org/abs/2611.17108) · [Code](https://github.com/arnabsanyal/LazyWeights) · [Models](https://huggingface.co/collections/arnabsanyal/lazyweights-6af7242c458566ddfc0b34de) · [Slides](https://arnabsanyal.com/preprint/lazyweights.html#Slides)
