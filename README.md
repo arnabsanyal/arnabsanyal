@@ -54,7 +54,7 @@ I work on making generative AI cheap enough to run where it is needed: on phones
 
 - **Chameleon: Dynamic Format Adapter for Efficient Diffusion**<br>
   Arnab Sanyal, Sandeep P. Chinchali · *ICLR 2027*<br>
-  [Project page](https://arnabsanyal.com/iclr2027/chameleon.html) · [OpenReview](https://openreview.net/forum?id=mRLcwDPSTy) · [arXiv](https://arxiv.org/abs/2609.33496) · [Code](https://github.com/arnabsanyal/Chameleon)
+  [Project page](https://arnabsanyal.com/iclr2027/chameleon.html) · [OpenReview](https://openreview.net/forum?id=mRLcwDPSTy) · [arXiv](https://arxiv.org/abs/2609.33496) · [Code](https://github.com/arnabsanyal/Chameleon) · [Hugging Face](https://huggingface.co/arnabsanyal/chameleon)
 - **EEG2MCU: Sensing-to-Execution Co-Design for Wearable EEG Inference**<br>
   Shoma Yukawa, Meghna Roychowdhury, Arnab Sanyal, Chengwei Zhou, Shreyas Sen, Gourav Datta · *DATE 2027*<br>
   [arXiv](https://arxiv.org/abs/2611.23619) · [PDF](https://arxiv.org/pdf/2611.23619)
