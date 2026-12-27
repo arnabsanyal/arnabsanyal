@@ -75,7 +75,7 @@ I work on making generative AI cheap enough to run where it is needed: on phones
   [arXiv](https://arxiv.org/abs/2505.02256)
 - **RT-NeuS: Towards Real-Time Neuro-Symbolic Video Understanding via Adaptive Temporal Verification**<br>
   Shawn Liang, Sahil Shah, Chengwei Zhou, S P Sharan, Harsh Goel, Arnab Sanyal, Sandeep Chinchali, Gourav Datta · *NeuS 2026*<br>
-  [arXiv](https://arxiv.org/abs/2602.23553)
+  [Paper](https://proceedings.mlr.press/v347/liang26a.html) · [PDF](https://raw.githubusercontent.com/mlresearch/v347/main/assets/liang26a/liang26a.pdf) · [arXiv](https://arxiv.org/abs/2602.23553)
 - **Hardware-Aware Learned Representation Compression for Distributed In-Sensor Vision**<br>
   Chengwei Zhou, Abu Masum, Xuming Chen, Mehran Moghadam, Sreetama Sarkar, Arnab Sanyal, Md Abdullah-Al Kaiser, M. Hassan Najafi, Sercan Aygun, Gourav Datta · *IEEE TETC, under review*<br>
   [arXiv](https://arxiv.org/abs/2609.13947)
