@@ -27,6 +27,14 @@
   <a href="mailto:mail@arnabsanyal.com">Email</a>
 </p>
 
+<!-- Live badges: shields.io reads the counters from arnabsanyal.com -->
+<p align="center">
+  <a href="https://scholar.google.com/citations?user=D9ebkwoAAAAJ"><img src="https://img.shields.io/badge/dynamic/regex?url=https%3A%2F%2Farnabsanyal.com%2F&amp;search=alt%3D%22GOOGLE%20SCHOLAR%20CITATIONS%22%5B%5E%3E%5D%2A%3E%5Cs%2A%3Cp%5B%5E%3E%5D%2Adata-count%3D%22%28%5Cd%2B%29%22&amp;replace=%241&amp;label=citations&amp;color=bd0518&amp;style=flat-square" alt="citations"></a>
+  <a href="https://scholar.google.com/citations?user=D9ebkwoAAAAJ"><img src="https://img.shields.io/badge/dynamic/regex?url=https%3A%2F%2Farnabsanyal.com%2F&amp;search=alt%3D%22GOOGLE%20SCHOLAR%20H-INDEX%22%5B%5E%3E%5D%2A%3E%5Cs%2A%3Cp%5B%5E%3E%5D%2Adata-count%3D%22%28%5Cd%2B%29%22&amp;replace=%241&amp;label=h-index&amp;color=bd0518&amp;style=flat-square" alt="h-index"></a>
+  <a href="https://stackoverflow.com/users/7517511/senior-mle"><img src="https://img.shields.io/badge/dynamic/regex?url=https%3A%2F%2Farnabsanyal.com%2F&amp;search=alt%3D%22STACK%20EXCHANGE%20OUTREACH%22%5B%5E%3E%5D%2A%3E%5Cs%2A%3Cp%5B%5E%3E%5D%2Adata-count%3D%22%28%5Cd%2B%29%5Cd%7B3%7D%22&amp;replace=%241k&amp;label=Stack%20Exchange%20reach&amp;color=bd0518&amp;style=flat-square" alt="Stack Exchange reach"></a>
+  <a href="https://arnabsanyal.com/#honors"><img src="https://img.shields.io/badge/dynamic/regex?url=https%3A%2F%2Farnabsanyal.com%2F&amp;search=alt%3D%22HONORS%20%26amp%3B%20AWARDS%22%5B%5E%3E%5D%2A%3E%5Cs%2A%3Cp%5B%5E%3E%5D%2Adata-count%3D%22%28%5Cd%2B%29%22&amp;replace=%241&amp;label=honors%20%26%20awards&amp;color=bd0518&amp;style=flat-square" alt="honors &amp; awards"></a>
+</p>
+
 ---
 
 <img hspace="20" align="right" src="coding.gif" width="400"/>
