@@ -69,7 +69,7 @@ I work on making generative AI cheap enough to run where it is needed: on phones
   [Project page](https://arnabsanyal.com/icassp2026/entrollm.html) · [Paper](https://doi.org/10.1109/ICASSP55912.2026.11464777) · [arXiv](https://arxiv.org/abs/2505.02380) · [Code](https://github.com/arnabsanyal/entrollm)
 - **EntroMCU: A Hardware-Algorithm Vision for LLM Inference on Microcontrollers** (invited)<br>
   Arnab Sanyal, Sandeep P. Chinchali, Gourav Datta · *ISVLSI 2026*<br>
-  [Paper](https://repositories.lib.utexas.edu/items/027c9158-e8fb-45f2-b590-8cacf7ad1cc3) · [PDF](https://repositories.lib.utexas.edu/server/api/core/bitstreams/91bdaeb0-b8bc-4a1c-aa30-9f433f2ffbf0/content)
+  [Paper](https://repositories.lib.utexas.edu/items/027c9158-e8fb-45f2-b590-8cacf7ad1cc3) · [PDF](https://repositories.lib.utexas.edu/server/api/core/bitstreams/91bdaeb0-b8bc-4a1c-aa30-9f433f2ffbf0/content) · [arXiv](https://arxiv.org/abs/2612.50328)
 - **OASIS: Optimized Lightweight Autoencoder System for Distributed In-Sensor Computing**<br>
   Chengwei Zhou, Sreetama Sarkar, Yuming Li, Arnab Sanyal, Md Abdullah-Al Kaiser, Sercan Aygun, Hassan Najafi, Gourav Datta · *ISVLSI 2026*<br>
   [arXiv](https://arxiv.org/abs/2505.02256)
